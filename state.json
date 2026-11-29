@@ -1,5 +1,5 @@
 {
-  "index": 255,
+  "index": 256,
   "history": [
     {
       "index": 242,
@@ -117,6 +117,15 @@
       "title": "7 HARSH REALITIES\nABOUT CONFIDENCE",
       "signature": "7 harsh realities about confidence confidence becomes weaker when it needs to be constantly displayed people who trust themselves rarely need every room to notice performance seeks witnesses competence seeks results that difference becomes obvious when attention disappears without an audience insecure confidence often loses its energy real confidence survives being unseen you know you are becoming stronger when you stop needing to prove it",
       "impact_score": 4.7
+    },
+    {
+      "index": 255,
+      "topic": "PEOPLE",
+      "angle": "PROJECTION",
+      "frame": "PSYCHOLOGICAL TRUTHS",
+      "title": "7 PSYCHOLOGICAL TRUTHS\nABOUT PEOPLE",
+      "signature": "7 psychological truths about people people often criticize in others what they struggle to face in themselves the accusation can reveal an uncomfortable internal conflict that does not make every criticism projection but repeated obsession with the same flaw is worth examining especially when the critic shows the same pattern privately the mirror is sometimes disguised as judgment pay attention to what people cannot stop talking about",
+      "impact_score": 5.0
     }
   ]
 }
