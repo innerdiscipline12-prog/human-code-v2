@@ -1,5 +1,5 @@
 {
-  "index": 256,
+  "index": 257,
   "history": [
     {
       "index": 242,
@@ -126,6 +126,15 @@
       "title": "7 PSYCHOLOGICAL TRUTHS\nABOUT PEOPLE",
       "signature": "7 psychological truths about people people often criticize in others what they struggle to face in themselves the accusation can reveal an uncomfortable internal conflict that does not make every criticism projection but repeated obsession with the same flaw is worth examining especially when the critic shows the same pattern privately the mirror is sometimes disguised as judgment pay attention to what people cannot stop talking about",
       "impact_score": 5.0
+    },
+    {
+      "index": 256,
+      "topic": "BOUNDARIES",
+      "angle": "ACCESS",
+      "frame": "HIDDEN LAWS",
+      "title": "7 HIDDEN LAWS\nABOUT BOUNDARIES",
+      "signature": "7 hidden laws about boundaries access to you should match the level of trust someone has earned giving everyone the same access removes the meaning of trust some people learn your weaknesses simply because you never protected them then private information becomes public leverage healthy distance is not hatred it is information management closeness should be earned through consistency not everyone deserves the same version of you",
+      "impact_score": 4.35
     }
   ]
 }
