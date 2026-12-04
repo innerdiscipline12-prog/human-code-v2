@@ -1,5 +1,5 @@
 {
-  "index": 260,
+  "index": 261,
   "history": [
     {
       "index": 242,
@@ -161,6 +161,15 @@
       "frame": "HARSH REALITIES",
       "title": "7 HARSH REALITIES\nABOUT LOYALTY",
       "signature": "7 harsh realities about loyalty need can imitate loyalty until the need disappears some relationships feel strong because both sides benefit remove the benefit and the emotional truth becomes clearer sudden distance can reveal what the relationship was actually built on that realization hurts because history can make convenience look like love loyalty survives when the transaction ends pay attention to who still values you without needing something",
+      "impact_score": 4.0
+    },
+    {
+      "index": 260,
+      "topic": "EGO",
+      "angle": "WINNING",
+      "frame": "UNCOMFORTABLE TRUTHS",
+      "title": "7 UNCOMFORTABLE TRUTHS\nABOUT EGO",
+      "signature": "7 uncomfortable truths about ego some people would rather win an argument than improve their life winning gives the ego an immediate reward learning usually requires admitting something was missing that admission feels like weakness to a fragile identity so the argument gets defended while the problem stays untouched a victory that changes nothing is still a loss the strongest mind can leave an argument with something learned",
       "impact_score": 4.0
     }
   ]
