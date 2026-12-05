@@ -1,5 +1,5 @@
 {
-  "index": 261,
+  "index": 262,
   "history": [
     {
       "index": 242,
@@ -171,6 +171,15 @@
       "title": "7 UNCOMFORTABLE TRUTHS\nABOUT EGO",
       "signature": "7 uncomfortable truths about ego some people would rather win an argument than improve their life winning gives the ego an immediate reward learning usually requires admitting something was missing that admission feels like weakness to a fragile identity so the argument gets defended while the problem stays untouched a victory that changes nothing is still a loss the strongest mind can leave an argument with something learned",
       "impact_score": 4.0
+    },
+    {
+      "index": 261,
+      "topic": "CONFIDENCE",
+      "angle": "REJECTION",
+      "frame": "PSYCHOLOGICAL TRUTHS",
+      "title": "7 PSYCHOLOGICAL TRUTHS\nABOUT CONFIDENCE",
+      "signature": "7 psychological truths about confidence rejection hurts more when you treat it as a verdict on your identity one person s decision can become a story you repeat about yourself then you start avoiding opportunities that might produce the same pain avoidance feels safe while quietly shrinking your world the rejection was one event the meaning you attached to it became a pattern confidence returns when outcomes stop defining your worth a closed door is information not a complete identity",
+      "impact_score": 4.45
     }
   ]
 }
